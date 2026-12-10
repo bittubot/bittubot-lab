@@ -1,0 +1,25 @@
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Model weights and caches: too large, and not your code
+*.gguf
+*.safetensors
+*.bin
+*.pt
+.cache/
+checkpoints/
+
+# Logs and editor leftovers
+*.log
+.ipynb_checkpoints/
+.DS_Store
