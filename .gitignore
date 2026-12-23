@@ -24,3 +24,4 @@ checkpoints/
 .ipynb_checkpoints/
 .DS_Store
 scratch
+serving/sglang/ec2-first-serve.md
